@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabelas</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        table {
+            width: 500px;
+            border-collapse: collapse;
+            position: relative;
+        }
+        td, th {
+            border: 1px solid black;
+            padding: 10px;   
+        }
+        caption {
+            font-size: 1,5em;
+            font-weight: bold;
+            padding: 10px;
+            background-color: lightgray;
+        }
+        thead, tfoot  {
+            background-color: #383838;
+            color: white;
+
+        }
+        thead > tr > th {
+            position: sticky;
+            top: -1px;
+            background-color: #383838;
+        }
+
+
+        tbody > tr:nth-child() {
+            background-color: lightgray;
+        }
+        td.num {
+            text-align: right;
+        }
+    </style>
+</head>
+<body>
+    <h1>Uso de tabelas grandes</h1>
+    <!--
+        ANATOMIA PARA TABELAS GRANDES 
+        TABLE
+            CAPITION
+            THEAD
+                TR, TD, TH
+            TBODY
+                TR, TD, TH
+            TFOOT
+                TR, TD, TH
+        -->
+                <table>
+                    <caption>População das Unidades Federativas</caption>
+                    <thead>
+                           <tr>
+                            <th scope="col">Estado</th>
+                            <th colspan="col" style="width: 50px;">População</th>
+                            </tr> 
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>São Paulo</td>
+                            <td class="num">45.919.049</td>
+                        </tr>
+                        <tr>
+                            <td>Minas Gerais</td>
+                            <td class="num">21.168.791</td>
+                        </tr>
+                        <tr>
+                            <td>Rio de Janeiro</td>
+                            <td class="num">17.264.943</td>
+                        </tr>
+                        <tr>
+                            <td>Bahia</td>
+                            <td class="num">14.873.064</td>
+                        </tr>
+                        <tr>
+                            <td>Paraná</td>
+                            <td class="num">11.433.957</td>
+                        </tr>
+                        <tr>
+                            <td>Rio Grande do Sul</td>
+                            <td class="num">11.377.239</td>
+                        </tr>
+                        <tr>
+                            <td>Ceará</td>
+                            <td class="num">9.132.078</td>
+                        </tr>
+                        <tr>
+                            <td>Pará</td>
+                            <td class="num">8.602.865</td>
+                        </tr>
+                        <tr>
+                            <td>Santa Catarina</td>
+                            <td class="num">7.164.788</td>
+                        </tr>
+                        <tr>
+                            <td>Maranhão</td>
+                            <td class="num">7.075.181</td>
+                        </tr>
+                        <tr>
+                            <td>Goiás</td>
+                            <td class="num">7.018.354</td>
+                        </tr>
+                        <tr>
+                            <td>Amazonas</td>
+                            <td class="num">4.144.597</td>
+                        </tr>
+                        <tr>
+                            <td>Espírito Santo</td>
+                            <td class="num">4.018.650</td>
+                        </tr>
+                        <tr>
+                            <td>Paraíba</td>
+                            <td class="num">4.018.127</td>
+                        </tr>
+                        <tr>
+                            <td>Rio Grande do Norte</td>
+                            <td class="num">3.506.853</td>
+                        </tr>
+                        <tr>
+                            <td>Mato Grosso</td>
+                            <td class="num">3.484.466</td>
+                        </tr>
+                        <tr>
+                            <td>Alagoas</td>
+                            <td class="num">3.377.357</td>
+                        </tr>
+                        <tr>
+                            <td>Piauí</td>
+                            <td class="num">3.273.227</td>
+                        </tr>
+                        <tr>
+                            <td>Distrito Federal</td>
+                            <td class="num">3.015.268</td>
+                        </tr>
+                        <tr>
+                            <td>Mato Grosso do Sul</td>
+                            <td class="num">2.778.986</td>
+                        </tr>
+                        <tr>
+                            <td>Sergipe</td>
+                            <td class="num">2.298.696</td>
+                        </tr>
+                        <tr>
+                            <td>Rondônia</td>
+                            <td class="num">1.777.225</td>
+                        </tr>
+                        <tr>
+                            <td>Tocantins</td>
+                            <td class="num">1.572.866</td>
+                        </tr>
+                        <tr>
+                            <td>Acre</td>
+                            <td class="num">881.935</td>
+                        </tr>
+                        <tr>
+                            <td>Amapá</td>
+                            <td class="num">845.731</td>
+                        </tr>
+                        <tr>
+                            <td>Roraima</td>
+                            <td class="num">605.761</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <th scope="row">Total de Habitantes</th>
+                            <td class="num"><strong>210.147.125</strong></td>
+                        </tr>
+
+                    </tfoot>
+                </table>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate esse enim omnis, similique fuga quis, sed molestiae non dolorum reprehenderit nihil optio exercitationem! Commodi voluptates nesciunt at natus esse provident? Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ducimus modi doloribus quia est ea eligendi quas molestias maiores delectus adipisci voluptatum error, nihil saepe eveniet. Iste consequuntur iure ab vitae.lorem Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero numquam omnis perferendis earum aperiam? Asperiores beatae nobis eum commodi veniam consequatur repellat illum voluptatem, accusamus consectetur molestias quod ab vero. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quaerat, delectus. Neque eius laboriosam sint corrupti pariatur aperiam rerum, minus quaerat eligendi a odio dolorum perspiciatis officia porro saepe dolores! Id. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Repellat omnis, modi doloribus obcaecati eveniet quos quaerat laborum quis, sunt voluptatum quasi quisquam eius ipsam doloremque repellendus, dolor consequuntur accusantium ad. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Minus aut ab illum quas, sunt ipsum earum ducimus necessitatibus dolores accusantium eligendi voluptatem labore autem fuga mollitia cupiditate veniam est temporibus! Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi harum aut consequatur ipsa laudantium dolore molestiae recusandae, perferendis id iusto dignissimos in nihil corporis. Sunt aspernatur odit illum ullam dolores? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptas laudantium in quisquam! Ex voluptates cupiditate ea aliquid explicabo eaque, quidem, deserunt numquam repellendus, quos quam optio perferendis facere ipsum vero. Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus assumenda soluta enim quam vero veritatis, voluptatum maiores odit dolor ipsum quo. Exercitationem incidunt cum illo nobis iusto natus quasi et. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Incidunt libero doloremque perferendis odio reprehenderit. Illum, obcaecati sunt nulla ad non eaque aliquid consequuntur dolorem voluptatibus, culpa, quidem amet laboriosam a. Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti quibusdam numquam perferendis voluptas necessitatibus! Architecto voluptate voluptates dignissimos nam voluptas magni consequatur aliquid sequi qui esse sint, blanditiis, ab mollitia. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Corporis voluptate labore minima culpa accusamus incidunt accusantium, earum sapiente sint reprehenderit id laboriosam velit adipisci repudiandae dolor ut, dolores nihil vero! Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti magnam, porro tempore dolorum repudiandae quae repellendus maiores quam nam aliquam quo, iste at cumque perspiciatis. Earum a sint id quaerat! Lorem ipsum dolor sit amet consectetur adipisicing elit. At officiis a, cum magni quod totam tempora sint illo corporis eum nam itaque dolor, qui nemo laboriosam laudantium fuga. Esse, at?  Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore architecto non necessitatibus, nesciunt placeat amet voluptatibus pariatur error repellat sint omnis nihil aspernatur dolor illum quis dignissimos iure facilis commodi!  Lorem ipsum dolor sit amet, consectetur adipisicing elit. Odit eos ab, nam aspernatur deserunt quisquam explicabo ipsum nihil eum possimus provident adipisci! Dignissimos nisi enim ipsa sint eum et non!  Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda harum quae eveniet saepe tenetur, ratione exercitationem culpa perferendis quaerat repellendus voluptates maiores. Perferendis cupiditate ex sapiente rerum quae doloribus eum.  Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ducimus commodi minima est nulla non nobis consectetur dolorem neque asperiores totam velit voluptate quod nisi, corrupti laborum eum earum ex odit.  Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi consequuntur alias delectus iusto dolorum temporibus deserunt nam amet optio labore, cumque corporis aliquid ducimus. Cumque ducimus rem iusto impedit totam!  Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fuga, blanditiis laborum esse expedita eum eligendi, iure ipsam excepturi eveniet est rem a consequatur provident sequi sit commodi aperiam architecto? Laboriosa  Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dignissimos, soluta. Ipsa aut accusantium blanditiis eius molestias earum, nostrum nisi tempore sequi velit beatae quae quaerat magni, cum officia, nam ex? Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse animi perferendis praesentium possimus porro error, distinctio doloremque perspiciatis, culpa accusantium enim dignissimos necessitatibus dolores eum magnam quod aliquid corrupti. Omnis?  Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam, totam itaque consequatur, est labore odio, recusandae corrupti officiis dolor natus sunt et deleniti! Possimus molestias, itaque fugiat optio perferendis qui.</p>
+</body>
+</html>
